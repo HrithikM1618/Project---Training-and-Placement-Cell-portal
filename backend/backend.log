@@ -1,0 +1,247 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.example:backend >-------------------------
+[INFO] Building backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.5:run (default-cli) > test-compile @ backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ backend ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ backend ---
+[INFO] skip non existing resourceDirectory D:\project-Training and placement celll portal\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ backend ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< spring-boot:3.2.5:run (default-cli) < test-compile @ backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.5:run (default-cli) @ backend ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-02-19T14:54:41.239+05:30  INFO 15388 --- [backend] [  restartedMain] com.placement.BackendApplication         : Starting BackendApplication using Java 25.0.1 with PID 15388 (D:\project-Training and placement celll portal\backend\target\classes started by hrith in D:\project-Training and placement celll portal\backend)
+2026-02-19T14:54:41.241+05:30  INFO 15388 --- [backend] [  restartedMain] com.placement.BackendApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-02-19T14:54:41.288+05:30  INFO 15388 --- [backend] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-19T14:54:41.288+05:30  INFO 15388 --- [backend] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-19T14:54:41.897+05:30  INFO 15388 --- [backend] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-19T14:54:41.958+05:30  INFO 15388 --- [backend] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 54 ms. Found 5 JPA repository interfaces.
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/C:/Users/hrith/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.20/tomcat-embed-core-10.1.20.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+2026-02-19T14:54:42.500+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-02-19T14:54:42.514+05:30  INFO 15388 --- [backend] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-19T14:54:42.514+05:30  INFO 15388 --- [backend] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-02-19T14:54:42.567+05:30  INFO 15388 --- [backend] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-19T14:54:42.567+05:30  INFO 15388 --- [backend] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1279 ms
+2026-02-19T14:54:42.596+05:30  INFO 15388 --- [backend] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-19T14:54:42.763+05:30  INFO 15388 --- [backend] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-02-19T14:54:42.764+05:30  INFO 15388 --- [backend] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-19T14:54:42.774+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-02-19T14:54:42.865+05:30  INFO 15388 --- [backend] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-19T14:54:42.906+05:30  INFO 15388 --- [backend] [  restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-02-19T14:54:42.935+05:30  INFO 15388 --- [backend] [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-19T14:54:43.112+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-19T14:54:43.151+05:30  WARN 15388 --- [backend] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-19T14:54:43.946+05:30  INFO 15388 --- [backend] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: create table company_profiles (id bigint generated by default as identity, company_description TEXT, created_at timestamp(6), industry varchar(255), logo_url varchar(255), updated_at timestamp(6), website_link varchar(255), user_id bigint not null, primary key (id))
+Hibernate: create table job_applications (id bigint generated by default as identity, applied_at timestamp(6), status varchar(255) not null check (status in ('APPLIED','SHORTLISTED','REJECTED','ACCEPTED')), updated_at timestamp(6), job_id bigint not null, student_id bigint not null, primary key (id))
+Hibernate: create table jobs (id bigint generated by default as identity, deadline timestamp(6) not null, description TEXT, location varchar(255) not null, posted_at timestamp(6), requirements TEXT, salary numeric(38,2), status varchar(255) not null check (status in ('OPEN','CLOSED')), title varchar(255) not null, updated_at timestamp(6), company_id bigint not null, primary key (id))
+Hibernate: create table student_profiles (id bigint generated by default as identity, cgpa float(53), created_at timestamp(6), education varchar(255), experience varchar(255), resume_url varchar(255), skills TEXT, updated_at timestamp(6), user_id bigint not null, primary key (id))
+Hibernate: create table users (id bigint generated by default as identity, created_at timestamp(6), email varchar(255) not null, name varchar(255) not null, password varchar(255) not null, role varchar(255) not null check (role in ('STUDENT','ADMIN','COMPANY')), updated_at timestamp(6), primary key (id))
+Hibernate: alter table if exists company_profiles drop constraint if exists UK_m1fe8i41r6u3a0o0bqy0sh65t
+Hibernate: alter table if exists company_profiles add constraint UK_m1fe8i41r6u3a0o0bqy0sh65t unique (user_id)
+Hibernate: alter table if exists student_profiles drop constraint if exists UK_hlcwb2egnj8mj3e0mouse1lgy
+Hibernate: alter table if exists student_profiles add constraint UK_hlcwb2egnj8mj3e0mouse1lgy unique (user_id)
+Hibernate: alter table if exists users drop constraint if exists UK_6dotkott2kjsp8vw4d0m25fb7
+Hibernate: alter table if exists users add constraint UK_6dotkott2kjsp8vw4d0m25fb7 unique (email)
+Hibernate: alter table if exists company_profiles add constraint FKns0ywxv4sm2h5xtalgw4663j5 foreign key (user_id) references users
+Hibernate: alter table if exists job_applications add constraint FKqt4m3c9yiioi16kwsyjrl0cpl foreign key (job_id) references jobs
+Hibernate: alter table if exists job_applications add constraint FKqxtt5v9mi302vt7gvti7wqfky foreign key (student_id) references users
+Hibernate: alter table if exists jobs add constraint FK1rtqleb6mw1ded5wtscx62y34 foreign key (company_id) references users
+Hibernate: alter table if exists student_profiles add constraint FK32koy3tgqtaujxhfsn0b9pel2 foreign key (user_id) references users
+2026-02-19T14:54:44.013+05:30  INFO 15388 --- [backend] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19T14:54:44.331+05:30  WARN 15388 --- [backend] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-19T14:54:44.573+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@152daff0, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1c1f0597, org.springframework.security.web.context.SecurityContextHolderFilter@5d741801, org.springframework.security.web.header.HeaderWriterFilter@2891629a, org.springframework.web.filter.CorsFilter@7455f0a6, org.springframework.security.web.authentication.logout.LogoutFilter@12afc57b, com.placement.backend.config.JwtAuthenticationFilter@c679f17, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@66f42634, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7a4caec8, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1ac1141d, org.springframework.security.web.session.SessionManagementFilter@4b80a263, org.springframework.security.web.access.ExceptionTranslationFilter@38fe4719, org.springframework.security.web.access.intercept.AuthorizationFilter@25659bd1]
+2026-02-19T14:54:44.754+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-02-19T14:54:44.778+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-02-19T14:54:44.785+05:30  INFO 15388 --- [backend] [  restartedMain] com.placement.BackendApplication         : Started BackendApplication in 3.854 seconds (process running for 4.289)
+2026-02-19T14:55:36.819+05:30  INFO 15388 --- [backend] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-19T14:55:36.819+05:30  INFO 15388 --- [backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-19T14:55:36.820+05:30  INFO 15388 --- [backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+No Bearer token found in request to /api/v1/auth/register
+Received Register Request: RegisterRequest{name='Test Company 6', email='testcompany6@example.com', password='password123', role=COMPANY}
+Hibernate: insert into users (created_at,email,name,password,role,updated_at,id) values (?,?,?,?,?,?,default)
+Extracted User Email form Token: testcompany6@example.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Loaded UserDetails: testcompany6@example.com, Authorities: [COMPANY]
+Authentication set in SecurityContext for: testcompany6@example.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: insert into jobs (company_id,deadline,description,location,posted_at,requirements,salary,status,title,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+No Bearer token found in request to /api/v1/auth/register
+Received Register Request: RegisterRequest{name='Test Student 6', email='teststudent6@example.com', password='password123', role=STUDENT}
+Hibernate: insert into users (created_at,email,name,password,role,updated_at,id) values (?,?,?,?,?,?,default)
+Extracted User Email form Token: teststudent6@example.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Loaded UserDetails: teststudent6@example.com, Authorities: [STUDENT]
+Authentication set in SecurityContext for: teststudent6@example.com
+Hibernate: select j1_0.id,j1_0.company_id,j1_0.deadline,j1_0.description,j1_0.location,j1_0.posted_at,j1_0.requirements,j1_0.salary,j1_0.status,j1_0.title,j1_0.updated_at from jobs j1_0 where j1_0.status=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.id=?
+2026-02-19T14:55:56.512+05:30  INFO 15388 --- [backend] [   File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-02-19T14:55:56.523+05:30  INFO 15388 --- [backend] [       Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19T14:55:56.527+05:30  WARN 15388 --- [backend] [       Thread-5] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-224]
+2026-02-19T14:55:56.527+05:30  INFO 15388 --- [backend] [       Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-19T14:55:56.528+05:30  INFO 15388 --- [backend] [       Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-02-19T14:55:56.591+05:30  INFO 15388 --- [backend] [  restartedMain] com.placement.BackendApplication         : Starting BackendApplication using Java 25.0.1 with PID 15388 (D:\project-Training and placement celll portal\backend\target\classes started by hrith in D:\project-Training and placement celll portal\backend)
+2026-02-19T14:55:56.591+05:30  INFO 15388 --- [backend] [  restartedMain] com.placement.BackendApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-02-19T14:55:56.726+05:30  INFO 15388 --- [backend] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-19T14:55:56.739+05:30  INFO 15388 --- [backend] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 5 JPA repository interfaces.
+2026-02-19T14:55:56.827+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-02-19T14:55:56.829+05:30  INFO 15388 --- [backend] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-19T14:55:56.829+05:30  INFO 15388 --- [backend] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-02-19T14:55:56.845+05:30  INFO 15388 --- [backend] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-19T14:55:56.846+05:30  INFO 15388 --- [backend] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 253 ms
+2026-02-19T14:55:56.857+05:30  INFO 15388 --- [backend] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-02-19T14:55:56.858+05:30  INFO 15388 --- [backend] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:testdb user=SA
+2026-02-19T14:55:56.859+05:30  INFO 15388 --- [backend] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-02-19T14:55:56.859+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-02-19T14:55:56.889+05:30  INFO 15388 --- [backend] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-19T14:55:56.891+05:30  INFO 15388 --- [backend] [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-19T14:55:56.895+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-19T14:55:56.896+05:30  WARN 15388 --- [backend] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-19T14:55:57.045+05:30  INFO 15388 --- [backend] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: create table company_profiles (id bigint generated by default as identity, company_description TEXT, created_at timestamp(6), industry varchar(255), logo_url varchar(255), updated_at timestamp(6), website_link varchar(255), user_id bigint not null, primary key (id))
+Hibernate: create table job_applications (id bigint generated by default as identity, applied_at timestamp(6), status varchar(255) not null check (status in ('APPLIED','SHORTLISTED','REJECTED','ACCEPTED')), updated_at timestamp(6), job_id bigint not null, student_id bigint not null, primary key (id))
+Hibernate: create table jobs (id bigint generated by default as identity, deadline timestamp(6) not null, description TEXT, location varchar(255) not null, posted_at timestamp(6), requirements TEXT, salary numeric(38,2), status varchar(255) not null check (status in ('OPEN','CLOSED')), title varchar(255) not null, updated_at timestamp(6), company_id bigint not null, primary key (id))
+Hibernate: create table student_profiles (id bigint generated by default as identity, cgpa float(53), created_at timestamp(6), education varchar(255), experience varchar(255), resume_url varchar(255), skills TEXT, updated_at timestamp(6), user_id bigint not null, primary key (id))
+Hibernate: create table users (id bigint generated by default as identity, created_at timestamp(6), email varchar(255) not null, name varchar(255) not null, password varchar(255) not null, role varchar(255) not null check (role in ('STUDENT','ADMIN','COMPANY')), updated_at timestamp(6), primary key (id))
+Hibernate: alter table if exists company_profiles drop constraint if exists UK_m1fe8i41r6u3a0o0bqy0sh65t
+Hibernate: alter table if exists company_profiles add constraint UK_m1fe8i41r6u3a0o0bqy0sh65t unique (user_id)
+Hibernate: alter table if exists student_profiles drop constraint if exists UK_hlcwb2egnj8mj3e0mouse1lgy
+Hibernate: alter table if exists student_profiles add constraint UK_hlcwb2egnj8mj3e0mouse1lgy unique (user_id)
+Hibernate: alter table if exists users drop constraint if exists UK_6dotkott2kjsp8vw4d0m25fb7
+Hibernate: alter table if exists users add constraint UK_6dotkott2kjsp8vw4d0m25fb7 unique (email)
+Hibernate: alter table if exists company_profiles add constraint FKns0ywxv4sm2h5xtalgw4663j5 foreign key (user_id) references users
+Hibernate: alter table if exists job_applications add constraint FKqt4m3c9yiioi16kwsyjrl0cpl foreign key (job_id) references jobs
+Hibernate: alter table if exists job_applications add constraint FKqxtt5v9mi302vt7gvti7wqfky foreign key (student_id) references users
+Hibernate: alter table if exists jobs add constraint FK1rtqleb6mw1ded5wtscx62y34 foreign key (company_id) references users
+Hibernate: alter table if exists student_profiles add constraint FK32koy3tgqtaujxhfsn0b9pel2 foreign key (user_id) references users
+2026-02-19T14:55:57.057+05:30  INFO 15388 --- [backend] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19T14:55:57.148+05:30  WARN 15388 --- [backend] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-19T14:55:57.204+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@753543a0, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@78866d4a, org.springframework.security.web.context.SecurityContextHolderFilter@173705d9, org.springframework.security.web.header.HeaderWriterFilter@4a488138, org.springframework.web.filter.CorsFilter@bf7242b, org.springframework.security.web.authentication.logout.LogoutFilter@2863, com.placement.backend.config.JwtAuthenticationFilter@6cb65352, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@26d7b395, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2818a736, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@46bee7ee, org.springframework.security.web.session.SessionManagementFilter@5f686143, org.springframework.security.web.access.ExceptionTranslationFilter@6dbb9d4f, org.springframework.security.web.access.intercept.AuthorizationFilter@74772e7d]
+2026-02-19T14:55:57.245+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-02-19T14:55:57.252+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-02-19T14:55:57.254+05:30  INFO 15388 --- [backend] [  restartedMain] com.placement.BackendApplication         : Started BackendApplication in 0.683 seconds (process running for 76.758)
+2026-02-19T14:55:57.255+05:30  INFO 15388 --- [backend] [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-02-19T14:56:21.770+05:30  INFO 15388 --- [backend] [   File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-02-19T14:56:21.776+05:30  INFO 15388 --- [backend] [       Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19T14:56:21.777+05:30  WARN 15388 --- [backend] [       Thread-7] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-224]
+2026-02-19T14:56:21.777+05:30  INFO 15388 --- [backend] [       Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-02-19T14:56:21.777+05:30  INFO 15388 --- [backend] [       Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-02-19T14:56:21.838+05:30  INFO 15388 --- [backend] [  restartedMain] com.placement.BackendApplication         : Starting BackendApplication using Java 25.0.1 with PID 15388 (D:\project-Training and placement celll portal\backend\target\classes started by hrith in D:\project-Training and placement celll portal\backend)
+2026-02-19T14:56:21.838+05:30  INFO 15388 --- [backend] [  restartedMain] com.placement.BackendApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-02-19T14:56:21.976+05:30  INFO 15388 --- [backend] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-19T14:56:21.990+05:30  INFO 15388 --- [backend] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 5 JPA repository interfaces.
+2026-02-19T14:56:22.057+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-02-19T14:56:22.058+05:30  INFO 15388 --- [backend] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-19T14:56:22.058+05:30  INFO 15388 --- [backend] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-02-19T14:56:22.075+05:30  INFO 15388 --- [backend] [  restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-19T14:56:22.075+05:30  INFO 15388 --- [backend] [  restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 236 ms
+2026-02-19T14:56:22.086+05:30  INFO 15388 --- [backend] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-02-19T14:56:22.087+05:30  INFO 15388 --- [backend] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection conn20: url=jdbc:h2:mem:testdb user=SA
+2026-02-19T14:56:22.087+05:30  INFO 15388 --- [backend] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-02-19T14:56:22.087+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-02-19T14:56:22.106+05:30  INFO 15388 --- [backend] [  restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-19T14:56:22.107+05:30  INFO 15388 --- [backend] [  restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-19T14:56:22.110+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-19T14:56:22.111+05:30  WARN 15388 --- [backend] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-19T14:56:22.190+05:30  INFO 15388 --- [backend] [  restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: create table company_profiles (id bigint generated by default as identity, company_description TEXT, created_at timestamp(6), industry varchar(255), logo_url varchar(255), updated_at timestamp(6), website_link varchar(255), user_id bigint not null, primary key (id))
+Hibernate: create table job_applications (id bigint generated by default as identity, applied_at timestamp(6), status varchar(255) not null check (status in ('APPLIED','SHORTLISTED','REJECTED','ACCEPTED')), updated_at timestamp(6), job_id bigint not null, student_id bigint not null, primary key (id))
+Hibernate: create table jobs (id bigint generated by default as identity, deadline timestamp(6) not null, description TEXT, location varchar(255) not null, posted_at timestamp(6), requirements TEXT, salary numeric(38,2), status varchar(255) not null check (status in ('OPEN','CLOSED')), title varchar(255) not null, updated_at timestamp(6), company_id bigint not null, primary key (id))
+Hibernate: create table student_profiles (id bigint generated by default as identity, cgpa float(53), created_at timestamp(6), education varchar(255), experience varchar(255), resume_url varchar(255), skills TEXT, updated_at timestamp(6), user_id bigint not null, primary key (id))
+Hibernate: create table users (id bigint generated by default as identity, created_at timestamp(6), email varchar(255) not null, name varchar(255) not null, password varchar(255) not null, role varchar(255) not null check (role in ('STUDENT','ADMIN','COMPANY')), updated_at timestamp(6), primary key (id))
+Hibernate: alter table if exists company_profiles drop constraint if exists UK_m1fe8i41r6u3a0o0bqy0sh65t
+Hibernate: alter table if exists company_profiles add constraint UK_m1fe8i41r6u3a0o0bqy0sh65t unique (user_id)
+Hibernate: alter table if exists student_profiles drop constraint if exists UK_hlcwb2egnj8mj3e0mouse1lgy
+Hibernate: alter table if exists student_profiles add constraint UK_hlcwb2egnj8mj3e0mouse1lgy unique (user_id)
+Hibernate: alter table if exists users drop constraint if exists UK_6dotkott2kjsp8vw4d0m25fb7
+Hibernate: alter table if exists users add constraint UK_6dotkott2kjsp8vw4d0m25fb7 unique (email)
+Hibernate: alter table if exists company_profiles add constraint FKns0ywxv4sm2h5xtalgw4663j5 foreign key (user_id) references users
+Hibernate: alter table if exists job_applications add constraint FKqt4m3c9yiioi16kwsyjrl0cpl foreign key (job_id) references jobs
+Hibernate: alter table if exists job_applications add constraint FKqxtt5v9mi302vt7gvti7wqfky foreign key (student_id) references users
+Hibernate: alter table if exists jobs add constraint FK1rtqleb6mw1ded5wtscx62y34 foreign key (company_id) references users
+Hibernate: alter table if exists student_profiles add constraint FK32koy3tgqtaujxhfsn0b9pel2 foreign key (user_id) references users
+2026-02-19T14:56:22.202+05:30  INFO 15388 --- [backend] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-19T14:56:22.305+05:30  WARN 15388 --- [backend] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-19T14:56:22.375+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@181b9fe7, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@31b00f6, org.springframework.security.web.context.SecurityContextHolderFilter@43d9465e, org.springframework.security.web.header.HeaderWriterFilter@1a42dd96, org.springframework.web.filter.CorsFilter@41173693, org.springframework.security.web.authentication.logout.LogoutFilter@2633f05, com.placement.backend.config.JwtAuthenticationFilter@289640b0, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@42495572, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@4e6b9ec0, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@696eedd2, org.springframework.security.web.session.SessionManagementFilter@4db103cb, org.springframework.security.web.access.ExceptionTranslationFilter@1a83724d, org.springframework.security.web.access.intercept.AuthorizationFilter@18861af1]
+2026-02-19T14:56:22.421+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-02-19T14:56:22.428+05:30  INFO 15388 --- [backend] [  restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-02-19T14:56:22.430+05:30  INFO 15388 --- [backend] [  restartedMain] com.placement.BackendApplication         : Started BackendApplication in 0.607 seconds (process running for 101.934)
+2026-02-19T14:56:22.431+05:30  INFO 15388 --- [backend] [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-02-19T14:57:53.326+05:30  INFO 15388 --- [backend] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-19T14:57:53.326+05:30  INFO 15388 --- [backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-19T14:57:53.327+05:30  INFO 15388 --- [backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: insert into users (created_at,email,name,password,role,updated_at,id) values (?,?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: select j1_0.id,j1_0.company_id,j1_0.deadline,j1_0.description,j1_0.location,j1_0.posted_at,j1_0.requirements,j1_0.salary,j1_0.status,j1_0.title,j1_0.updated_at from jobs j1_0 left join users c1_0 on c1_0.id=j1_0.company_id where c1_0.id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: insert into jobs (company_id,deadline,description,location,posted_at,requirements,salary,status,title,updated_at,id) values (?,?,?,?,?,?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: select j1_0.id,j1_0.company_id,j1_0.deadline,j1_0.description,j1_0.location,j1_0.posted_at,j1_0.requirements,j1_0.salary,j1_0.status,j1_0.title,j1_0.updated_at from jobs j1_0 left join users c1_0 on c1_0.id=j1_0.company_id where c1_0.id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: insert into users (created_at,email,name,password,role,updated_at,id) values (?,?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: insert into users (created_at,email,name,password,role,updated_at,id) values (?,?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: insert into users (created_at,email,name,password,role,updated_at,id) values (?,?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: select j1_0.id,j1_0.company_id,j1_0.deadline,j1_0.description,j1_0.location,j1_0.posted_at,j1_0.requirements,j1_0.salary,j1_0.status,j1_0.title,j1_0.updated_at from jobs j1_0 where j1_0.status=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.updated_at from users u1_0 where u1_0.email=?
+^C

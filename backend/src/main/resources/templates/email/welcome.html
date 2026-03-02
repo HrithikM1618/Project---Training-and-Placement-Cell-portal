@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Welcome to Placement Portal</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: linear-gradient(135deg, #1e1b4b, #1e293b);
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #7c3aed, #2563eb);
+            padding: 36px 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            color: #fff;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .header p {
+            margin: 8px 0 0;
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 15px;
+        }
+
+        .body {
+            padding: 40px;
+        }
+
+        .greeting {
+            font-size: 20px;
+            font-weight: 600;
+            color: #f1f5f9;
+            margin-bottom: 16px;
+        }
+
+        .message {
+            color: #cbd5e1;
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .feature-icon {
+            font-size: 22px;
+        }
+
+        .feature-text {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        .feature-text strong {
+            color: #e2e8f0;
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .cta {
+            display: inline-block;
+            background: linear-gradient(135deg, #7c3aed, #2563eb);
+            color: #fff;
+            text-decoration: none;
+            padding: 14px 32px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 15px;
+            margin-top: 28px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 24px 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .footer p {
+            margin: 0;
+            color: #64748b;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎓 Welcome!</h1>
+            <p>Training &amp; Placement Cell Portal</p>
+        </div>
+        <div class="body">
+            <div class="greeting">Hello, <span th:text="${name}">User</span>! 👋</div>
+            <p class="message">Your account has been successfully created on the <strong>Training and Placement Cell
+                    Portal</strong>. You're all set to get started!</p>
+
+            <div th:if="${role == 'STUDENT'}">
+                <div class="feature"><span class="feature-icon">🔍</span>
+                    <div class="feature-text"><strong>Browse Jobs</strong>Explore curated opportunities matching your
+                        skills</div>
+                </div>
+                <div class="feature"><span class="feature-icon">📄</span>
+                    <div class="feature-text"><strong>Build Your Profile</strong>Add your CGPA, skills, and resume URL
+                    </div>
+                </div>
+                <div class="feature"><span class="feature-icon">📊</span>
+                    <div class="feature-text"><strong>Track Applications</strong>Monitor your application status in
+                        real-time</div>
+                </div>
+                <div class="feature"><span class="feature-icon">📅</span>
+                    <div class="feature-text"><strong>Interview Schedule</strong>View upcoming interviews from the
+                        dashboard</div>
+                </div>
+            </div>
+            <div th:if="${role == 'COMPANY'}">
+                <div class="feature"><span class="feature-icon">📋</span>
+                    <div class="feature-text"><strong>Post Jobs</strong>Reach hundreds of qualified candidates</div>
+                </div>
+                <div class="feature"><span class="feature-icon">👥</span>
+                    <div class="feature-text"><strong>Review Applications</strong>Shortlist, review, and select
+                        candidates</div>
+                </div>
+                <div class="feature"><span class="feature-icon">📅</span>
+                    <div class="feature-text"><strong>Schedule Interviews</strong>Set up interviews directly from the
+                        portal</div>
+                </div>
+            </div>
+
+            <a href="http://localhost:5173" class="cta">Go to Dashboard →</a>
+        </div>
+        <div class="footer">
+            <p>Training &amp; Placement Cell Portal · You received this because you registered an account.</p>
+        </div>
+    </div>
+</body>
+
+</html>

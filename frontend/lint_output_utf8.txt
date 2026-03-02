@@ -1,0 +1,205 @@
+﻿
+D:\project-Training and placement celll portal\frontend\src\components\company\CompanyJobCard.jsx
+  1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\components\layout\Navbar.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\components\student\ApplicationCard.jsx
+   1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     no-unused-vars
+  44:18  error  Error: Cannot create components during render
+
+Components created during render will reset their state each time they are created. Declare components outside of render.
+
+  42 |
+  43 |             <div className={`flex items-center gap-2 px-3 py-1.5 rounded-full border ${getStatusColor(application.status)}`}>
+> 44 |                 <StatusIcon className="w-4 h-4" />
+     |                  ^^^^^^^^^^ This component is created during render
+  45 |                 <span className="text-xs font-medium">{application.status}</span>
+  46 |             </div>
+  47 |         </Card>
+
+  28 |     };
+  29 |
+> 30 |     const StatusIcon = getStatusIcon(application.status);
+     |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ The component is created during render here
+  31 |
+  32 |     return (
+  33 |         <Card hover className="flex items-center justify-between p-4">  react-hooks/static-components
+
+D:\project-Training and placement celll portal\frontend\src\components\student\JobCard.jsx
+  1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\components\ui\Button.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\components\ui\Card.jsx
+  1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\components\ui\Input.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\hooks\useAuth.js
+  1:23  error  'useQuery' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\pages\Landing.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\pages\admin\Dashboard.jsx
+   1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    no-unused-vars
+  10:37  error  'statsLoading' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     no-unused-vars
+  11:37  error  'usersLoading' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     no-unused-vars
+  20:45  error  'Icon' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 no-unused-vars
+  39:18  error  Error: Cannot create components during render
+
+Components created during render will reset their state each time they are created. Declare components outside of render.
+
+  37 |             {/* Stats Grid */}
+  38 |             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+> 39 |                 <StatCard
+     |                  ^^^^^^^^ This component is created during render
+  40 |                     label="Total Students"
+  41 |                     value={stats?.totalStudents}
+  42 |                     icon={Users}
+
+  18 |     );
+  19 |
+> 20 |     const StatCard = ({ label, value, icon: Icon, color }) => (
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 21 |         <Card className="relative overflow-hidden">
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 22 |             <div className={`absolute top-0 right-0 p-4 opacity-10 bg-gradient-to-br ${color} rounded-bl-3xl`}>
+     ΓÇª
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 29 |         </Card>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 30 |     );
+     | ^^^^^^ The component is created during render here
+  31 |
+  32 |     return (
+  33 |         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">  react-hooks/static-components
+  45:18  error  Error: Cannot create components during render
+
+Components created during render will reset their state each time they are created. Declare components outside of render.
+
+  43 |                     color="from-blue-500 to-cyan-500"
+  44 |                 />
+> 45 |                 <StatCard
+     |                  ^^^^^^^^ This component is created during render
+  46 |                     label="Total Companies"
+  47 |                     value={stats?.totalCompanies}
+  48 |                     icon={Briefcase}
+
+  18 |     );
+  19 |
+> 20 |     const StatCard = ({ label, value, icon: Icon, color }) => (
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 21 |         <Card className="relative overflow-hidden">
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 22 |             <div className={`absolute top-0 right-0 p-4 opacity-10 bg-gradient-to-br ${color} rounded-bl-3xl`}>
+     ΓÇª
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 29 |         </Card>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 30 |     );
+     | ^^^^^^ The component is created during render here
+  31 |
+  32 |     return (
+  33 |         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">                                          react-hooks/static-components
+  51:18  error  Error: Cannot create components during render
+
+Components created during render will reset their state each time they are created. Declare components outside of render.
+
+  49 |                     color="from-purple-500 to-pink-500"
+  50 |                 />
+> 51 |                 <StatCard
+     |                  ^^^^^^^^ This component is created during render
+  52 |                     label="Active Jobs"
+  53 |                     value={stats?.activeJobs}
+  54 |                     icon={FileText}
+
+  18 |     );
+  19 |
+> 20 |     const StatCard = ({ label, value, icon: Icon, color }) => (
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 21 |         <Card className="relative overflow-hidden">
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 22 |             <div className={`absolute top-0 right-0 p-4 opacity-10 bg-gradient-to-br ${color} rounded-bl-3xl`}>
+     ΓÇª
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 29 |         </Card>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 30 |     );
+     | ^^^^^^ The component is created during render here
+  31 |
+  32 |     return (
+  33 |         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">                                                 react-hooks/static-components
+  57:18  error  Error: Cannot create components during render
+
+Components created during render will reset their state each time they are created. Declare components outside of render.
+
+  55 |                     color="from-amber-500 to-orange-500"
+  56 |                 />
+> 57 |                 <StatCard
+     |                  ^^^^^^^^ This component is created during render
+  58 |                     label="Placements"
+  59 |                     value={stats?.placements}
+  60 |                     icon={CheckCircle}
+
+  18 |     );
+  19 |
+> 20 |     const StatCard = ({ label, value, icon: Icon, color }) => (
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 21 |         <Card className="relative overflow-hidden">
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 22 |             <div className={`absolute top-0 right-0 p-4 opacity-10 bg-gradient-to-br ${color} rounded-bl-3xl`}>
+     ΓÇª
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 29 |         </Card>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 30 |     );
+     | ^^^^^^ The component is created during render here
+  31 |
+  32 |     return (
+  33 |         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">                                              react-hooks/static-components
+
+D:\project-Training and placement celll portal\frontend\src\pages\auth\CompanyLogin.jsx
+   3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  33:18  error  'error' is defined but never used                                              no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\pages\auth\Login.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\pages\auth\Register.jsx
+   3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                    no-unused-vars
+  54:17  error  'confirmPassword' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\pages\auth\StudentLogin.jsx
+   3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  44:18  error  'error' is defined but never used                                              no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\pages\company\CreateJob.jsx
+  3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\pages\company\Dashboard.jsx
+   2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u         no-unused-vars
+  10:13  error  'user' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\pages\company\JobApplications.jsx
+  3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\pages\company\Profile.jsx
+  3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\pages\student\Dashboard.jsx
+  1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\pages\student\JobList.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+D:\project-Training and placement celll portal\frontend\src\pages\student\Profile.jsx
+   3:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u         no-unused-vars
+  11:13  error  'user' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+Γ£û 34 problems (34 errors, 0 warnings)
+

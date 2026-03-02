@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Application Status Update</title>
+  <style>
+    body { margin:0; padding:0; font-family:'Segoe UI',Arial,sans-serif; background:#0f172a; color:#e2e8f0; }
+    .container { max-width:600px; margin:40px auto; background:linear-gradient(135deg,#1e1b4b,#1e293b); border-radius:16px; overflow:hidden; border:1px solid rgba(255,255,255,0.08); }
+    .header { background:linear-gradient(135deg,#7c3aed,#2563eb); padding:36px 40px; text-align:center; }
+    .header h1 { margin:0; color:#fff; font-size:24px; font-weight:700; }
+    .header p { margin:8px 0 0; color:rgba(255,255,255,0.8); font-size:14px; }
+    .body { padding:36px 40px; }
+    .greeting { font-size:18px; font-weight:600; color:#f1f5f9; margin-bottom:16px; }
+    .status-badge { display:inline-block; padding:8px 20px; border-radius:50px; font-weight:700; font-size:14px; margin:16px 0; }
+    .status-APPLIED { background:#1e40af33; color:#60a5fa; border:1px solid #3b82f6; }
+    .status-UNDER_REVIEW { background:#92400e33; color:#fbbf24; border:1px solid #f59e0b; }
+    .status-SELECTED { background:#06452033; color:#34d399; border:1px solid #10b981; }
+    .status-ACCEPTED { background:#06452033; color:#34d399; border:1px solid #10b981; }
+    .status-REJECTED { background:#7f1d1d33; color:#f87171; border:1px solid #ef4444; }
+    .job-card { background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); border-radius:12px; padding:20px; margin:20px 0; }
+    .job-card h3 { margin:0 0 8px; color:#a78bfa; font-size:16px; }
+    .job-card p { margin:0; color:#94a3b8; font-size:13px; }
+    .message { color:#cbd5e1; font-size:14px; line-height:1.7; }
+    .footer { text-align:center; padding:24px 40px; border-top:1px solid rgba(255,255,255,0.06); }
+    .footer p { margin:0; color:#64748b; font-size:12px; }
+    .cta { display:inline-block; background:linear-gradient(135deg,#7c3aed,#2563eb); color:#fff; text-decoration:none; padding:12px 28px; border-radius:8px; font-weight:600; font-size:14px; margin-top:20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🎓 Placement Cell Portal</h1>
+      <p>Application Status Update</p>
+    </div>
+    <div class="body">
+      <div class="greeting">Hi <span th:text="${studentName}">Student</span>,</div>
+      <p class="message">Your application status has been updated:</p>
+      <div class="job-card">
+        <h3 th:text="${jobTitle}">Job Title</h3>
+        <p th:text="${companyName}">Company Name</p>
+      </div>
+      <p class="message">New Status:</p>
+      <span class="status-badge" th:classappend="'status-' + ${status}" th:text="${statusDisplay}">STATUS</span>
+
+      <div th:if="${status == 'SELECTED' or status == 'ACCEPTED'}">
+        <p class="message">🎉 Congratulations! The company has shown interest in your profile. Please check the portal for further details and next steps.</p>
+      </div>
+      <div th:if="${status == 'UNDER_REVIEW'}">
+        <p class="message">⏳ Your application is currently being reviewed by the company. We'll notify you of any further updates.</p>
+      </div>
+      <div th:if="${status == 'REJECTED'}">
+        <p class="message">Thank you for your interest. Unfortunately, the company has decided to move forward with other candidates. Keep applying — the right opportunity is out there!</p>
+      </div>
+
+      <a href="http://localhost:5173/student/applications" class="cta">View My Applications</a>
+    </div>
+    <div class="footer">
+      <p>Training &amp; Placement Cell Portal · This is an automated email, please do not reply.</p>
+    </div>
+  </div>
+</body>
+</html>
